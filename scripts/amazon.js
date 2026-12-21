@@ -67,7 +67,7 @@ document.querySelectorAll('.js-add-to-cart')
     buttonElement.addEventListener('click', () => {
       // console.log(buttonElement.dataset.productName);
       const {productId} = buttonElement.dataset
-      console.log(productId);
+      // console.log(productId);
 
       let matchingItem;
       cart.forEach((item) => {
@@ -85,8 +85,12 @@ document.querySelectorAll('.js-add-to-cart')
           quantity: 1,
         });
       }
-
-      console.log(cart);
       
+      let totalCartQuantity = 0;
+      cart.forEach((item) => {
+        totalCartQuantity += item.quantity
+      })
+
+      document.querySelector('.js-cart-quantity').innerHTML = totalCartQuantity
     })
   })
