@@ -1,7 +1,8 @@
 // we are saving the data of each produbt in products list 
 // then we will generate the HTML for each product using JS
 // then we will put it on the web page
-
+import { cart } from '../data/cart.js'
+import { products } from '../data/products.js';
 
 let productsHTML = ''
 products.forEach((product) => {
